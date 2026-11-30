@@ -1,0 +1,208 @@
+[
+  {
+    "file": "images/app-ai-answer.png",
+    "sha256": "ac4ddbdc92adb9015c1ca0a65dbfb968e7ab841d7daca74d7527f6c7852fc3ff",
+    "source": "native-public-app-or-android-picker"
+  },
+  {
+    "file": "images/app-ai-citation-jump.png",
+    "sha256": "076fa3c2eec344476baff6edbc4264734a91e253d6ae4a0aaeaf0ef974a85e67",
+    "source": "native-public-app-or-android-picker"
+  },
+  {
+    "file": "images/app-ai-evidence-expanded.png",
+    "sha256": "68727ed190cdd52f0a53d49a42bb67c1e6e805528b221b1e69d92846ef1fbf45",
+    "source": "native-public-app-or-android-picker"
+  },
+  {
+    "file": "images/app-ai-history.png",
+    "sha256": "b5c6a0ce23c228d67cd1d24819e51d034ea9c2821ecc105d02d9c93e83f4c1c0",
+    "source": "native-public-app-or-android-picker"
+  },
+  {
+    "file": "images/app-backup-center.png",
+    "sha256": "537c902a2451a1967484b7979f6df55e0e0099de593024a9bd27963305703614",
+    "source": "native-public-app-or-android-picker"
+  },
+  {
+    "file": "images/app-backup-options.png",
+    "sha256": "fa9d4244cfb51a1ef0e9bdea2007b4ef25ce582e50b98ba0819d979ef6621fd2",
+    "source": "native-public-app-or-android-picker"
+  },
+  {
+    "file": "images/app-companion-notes.png",
+    "sha256": "597916f7ca00f4012b529960d3989ad93496a5e8a2c77db0cfb17130720c53ae",
+    "source": "native-public-app-or-android-picker"
+  },
+  {
+    "file": "images/app-deepseek-settings-actions.png",
+    "sha256": "f31021ee61a8b5a509ccbaedf755075ddb702b8a24709dbdcee53f58024da976",
+    "source": "native-public-app-or-android-picker"
+  },
+  {
+    "file": "images/app-deepseek-settings.png",
+    "sha256": "d592f4a49f83b92600f5eb6b1a07f4dc1772b11b6d652eeddb27f44f806b7b39",
+    "source": "native-public-app-or-android-picker"
+  },
+  {
+    "file": "images/app-diagram.png",
+    "sha256": "5a46e4418fb7d1bc1a97e3b143e8e7defa8667e9f45f0c0f03e5fce7d0c28221",
+    "source": "native-public-app-or-android-picker"
+  },
+  {
+    "file": "images/app-library.png",
+    "sha256": "ba5b6d7c6c1d19363cd3107128a1d120e803a5e1b008748cf32116a4694e8373",
+    "source": "native-public-app-or-android-picker"
+  },
+  {
+    "file": "images/app-license.png",
+    "sha256": "6eaa92438483ab985df19807db2fdb1602f52b46aee350c9f50a43597d0384a2",
+    "source": "native-public-app-or-android-picker"
+  },
+  {
+    "file": "images/app-notebook.png",
+    "sha256": "0e60c8077366ec89599f7cfed77373b1158221d4420f0dc07383b4f4cddc82ff",
+    "source": "native-public-app-or-android-picker"
+  },
+  {
+    "file": "images/app-privacy.png",
+    "sha256": "4244e76caf27a12d2774768d9c56ea6c2dd6d331d7a7c2a8508c6c6ad4abf3de",
+    "source": "native-public-app-or-android-picker"
+  },
+  {
+    "file": "images/app-reading.png",
+    "sha256": "dffb4f838e9bb7e0d8dd74f8a4b5840379530b65de8fd2937a9befe1cca2abbc",
+    "source": "native-public-app-or-android-picker"
+  },
+  {
+    "file": "images/app-settings.png",
+    "sha256": "00bb7c55dee002ca5864393df76c9ec7c45a1bc2cef8c352b6abc21843d7ea47",
+    "source": "native-public-app-or-android-picker"
+  },
+  {
+    "file": "images/app-webdav-settings.png",
+    "sha256": "b8852a29e36b2d1f02020e8e2d136f1c5d973c98f5b44cb64916d6b803c1eb45",
+    "source": "native-public-app-or-android-picker"
+  },
+  {
+    "file": "images/app-zotero-key.png",
+    "sha256": "4c3848a1ff41c59265b8d17ec64abd3088f9c1b2fd522f8e27e4ad975827b957",
+    "source": "native-public-app-or-android-picker"
+  },
+  {
+    "file": "images/backup-folder-picker.png",
+    "sha256": "d74b36a83537b8a1bd0fbb0dfeb0b42b29776a743e522e04b3d8a8110fbab839",
+    "source": "native-public-app-or-android-picker"
+  },
+  {
+    "file": "images/backup-preview.png",
+    "sha256": "64f7c08a5b7e8414eb8b62f531a7ee1fe8582e9720b7027a56b718b29c2fb64d",
+    "source": "native-public-app-or-android-picker"
+  },
+  {
+    "file": "images/backup-restore-confirm.png",
+    "sha256": "0be345c19b30992956cee5332d9fd068583b51ef5c856c666ecdee0df488c5f5",
+    "source": "native-public-app-or-android-picker"
+  },
+  {
+    "file": "images/deepseek-first-call-zh.jpg",
+    "sha256": "c473af8f9c429f02337d848437f73c55474a9107c7056c9ce03d6116599a83ee",
+    "source": "official-browser-or-official-help"
+  },
+  {
+    "file": "images/deepseek-sign-in.jpg",
+    "sha256": "92c6e2c7de5460586c0d3ec5d2f527a7f2f163f93956c9abeea66b7852e34319",
+    "source": "official-browser-or-official-help"
+  },
+  {
+    "file": "images/zotero-desktop-webdav.jpg",
+    "sha256": "af75b4129ebc780d163f0478ac050d0336a13705a4e72204b75cb9073fce2918",
+    "source": "official-browser-or-official-help"
+  },
+  {
+    "file": "images/zotero-key-permissions.jpg",
+    "sha256": "fd23f1b9095c72f1e18ce25fd9de9129562b22a1d6ea3c3b9437b224ffe7c3a7",
+    "source": "official-browser-or-official-help"
+  },
+  {
+    "file": "images/app-usage-consent.png",
+    "sha256": "d5e8b98e2110687affb10604c416c461ff9e467867d48c2d2a64cfb92483c439",
+    "source": "native-isolated-usage-verification-app",
+    "version": "0.27.33-beta.1",
+    "captured": "2026-11-29"
+  },
+  {
+    "file": "images/app-usage-default-off.png",
+    "sha256": "39c85cab9c549dc5908cd795132b392d420d7b81be89b7c977ba02cc15d23607",
+    "source": "native-isolated-usage-verification-app",
+    "version": "0.27.33-beta.1",
+    "captured": "2026-11-29"
+  },
+  {
+    "file": "images/app-usage-after-disabled.png",
+    "sha256": "415805c9f5e2771f327b541da54bc15b63480ce1656ef56d9b22446992c0d4cd",
+    "source": "native-isolated-usage-verification-app",
+    "version": "0.27.33-beta.1",
+    "captured": "2026-11-29"
+  },
+  {
+    "file": "images/app-usage-default-on-v34.png",
+    "sha256": "17cbea8aeca3ec06efd7441a12dd9424144f14ac82098cdf5de7a57f13ac0559",
+    "source": "native-isolated-usage-verification-app",
+    "version": "0.27.34-beta.1",
+    "captured": "2026-11-29"
+  },
+  {
+    "file": "images/app-usage-after-disabled-v34.png",
+    "sha256": "a9384902ebf59dc544bf9b1c656e0b0281b6a1f104a64433a3ab309ce9f4f75e",
+    "source": "native-isolated-usage-verification-app",
+    "version": "0.27.34-beta.1",
+    "captured": "2026-11-29"
+  },
+  {
+    "file": "images/app-announcement-center.png",
+    "sha256": "207db2a51740e4dbfa64508b0c8a25847865f6190fcd1122fe8b76d738db7b08",
+    "source": "native-isolated-announcement-verification-app-real-empty-feed",
+    "version": "0.27.35-beta.1",
+    "captured": "2026-11-29"
+  },
+  {
+    "file": "images/app-announcement-banner.png",
+    "sha256": "c48b2c9f358666b92bbe9260338610b807190021506977bbb3037eb69c289b84",
+    "source": "native-isolated-announcement-verification-app-local-synthetic-announcement",
+    "version": "0.27.35-beta.1",
+    "captured": "2026-11-29"
+  },
+  {
+    "file": "images/app-announcement-detail.png",
+    "sha256": "561d12dedc2e81233a246535f35c3793b96f7688cc96f1cf587439f446009409",
+    "source": "native-isolated-announcement-verification-app-local-synthetic-announcement",
+    "version": "0.27.35-beta.1",
+    "captured": "2026-11-29"
+  },
+  {
+    "file": "images/app-reading36-partial-report.png",
+    "sha256": "82041583e9d7d03cb8db224de4d03aff5026d74b0b17279488b2afa17fd4586d",
+    "source": "native-isolated-reading36-synthetic-mock"
+  },
+  {
+    "file": "images/app-reading36-partial-notes.png",
+    "sha256": "c76da8662086d84b82b39c86d52d3d86d221a3be4768eb52d203fa0bc0d0955b",
+    "source": "native-isolated-reading36-synthetic-mock"
+  },
+  {
+    "file": "images/app-fullscreen37-normal.png",
+    "sha256": "9df83acd0d0a67a4ea1e6b3f791c2c60cc0949a7b07bf3b8db7dea4547a31bb2",
+    "source": "native-isolated-fullscreen37-synthetic-pdf"
+  },
+  {
+    "file": "images/app-fullscreen37-hidden.png",
+    "sha256": "22d8a33c03ce0a4e9c4e1859d5a7fe0f61e8fd09710205c848e4cd2316f4f092",
+    "source": "native-isolated-fullscreen37-synthetic-pdf"
+  },
+  {
+    "file": "images/app-fullscreen37-revealed.png",
+    "sha256": "eac58abf651be4eb1a16d64ec5d79626aaf913ce0d045fe944ac3ca899271f1f",
+    "source": "native-isolated-fullscreen37-synthetic-pdf"
+  }
+]

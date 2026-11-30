@@ -1,0 +1,61 @@
+ZotNote Personal Non-Commercial Use License 1.0
+SPDX-License-Identifier: LicenseRef-ZotNote-Personal-Use-1.0
+Copyright (c) 2026 gaoziqiang404-rgb. All rights reserved.
+
+1. Scope
+This license applies to the independently owned ZotNote software and materials
+designated by the copyright holder as use-only, beginning with the official
+0.27.38-beta.1 release. It does not replace a license already granted for an
+earlier version, and it does not relicense separately identified third-party
+libraries, fonts, models or other materials.
+
+2. Limited permission to use
+The copyright holder grants you a free, non-exclusive, non-transferable,
+non-sublicensable permission to install and run unmodified official ZotNote
+executables on devices you control for personal study, teaching, experimentation
+and research without a commercial purpose. You may retain private installation
+copies for your own backup and reinstallation, share official download links,
+and publish your own screenshots and non-commercial reviews of lawful use.
+No permission to obtain or disclose the application's proprietary source code
+is granted or promised. This software is not offered as open-source software.
+
+3. Rights not granted
+Except for section 2, a separate written permission, applicable law that cannot
+be excluded, or an applicable third-party license, no permission is granted to
+modify, create derivative versions, extract proprietary source code, reverse
+engineer, repackage, sublicense, redistribute or mirror ZotNote executables or
+proprietary code. Do not sell the software, charge for its distribution or use
+it to provide paid services, advertising-based software services, business
+operations, commercial research and development, or a commercial product.
+An educational affiliation or provision without charge does not by itself make
+a commercial purpose non-commercial. Do not remove notices or claim that a
+third-party version is official. Names and logos grant no trademark license.
+
+4. Third-party and user rights
+All separately licensed components retain their original licenses, exceptions,
+notices and any corresponding-source requirements. Those rights are not reduced
+by this license; the third-party terms control for those components. Required
+third-party license texts and source materials are supplied separately. They
+are not an offer of ZotNote's proprietary application source code.
+Your papers, handwriting, notes, drawings, backups, prompts and model outputs
+do not become the copyright holder's property by using ZotNote. Their applicable
+rights remain unchanged. Paying an independent provider such as DeepSeek for
+your own API usage in a permitted activity is allowed; this does not authorize
+selling ZotNote or services based on it.
+
+5. No warranty
+To the extent permitted by applicable law, ZotNote is provided AS IS without
+warranties of availability, accuracy, fitness, compatibility or data recovery.
+Maintain and verify your own backups. Synchronization is not a full backup.
+Nothing here excludes rights or liabilities that applicable law does not allow
+the parties to exclude.
+
+6. Termination and version boundaries
+Permission for a copy governed by this license terminates if you materially
+breach its conditions. This does not transfer ownership of your user data or
+terminate rights independently granted by third-party licenses or applicable
+law. An earlier, legitimately obtained ZotNote version remains subject to the
+license that accompanied that version; this text does not revoke it retroactively.
+
+The English text is the license. The Chinese guide in docs/license-zh.md
+explains the intended boundaries without replacing the text above.
