@@ -1,12 +1,12 @@
 # ZotNote
 
-面向 Android 平板科研阅读的文献、手写笔记、思维框图和 AI 辅助问答工具。当前版本 **0.27.38-beta.1** 保留阅读全屏、整篇精读断点恢复、公告、可关闭的使用统计以及既有阅读、备份和 Zotero 同步能力。
+面向 Android 平板科研阅读的文献、手写笔记、思维框图和 AI 辅助问答工具。当前公开测试版 **0.27.54-beta.1** 优化了文库、阅读器与 AI 助读的界面，支持三种主题。
 
 **免费、仅限非商业使用；软件自有源码不再公开。** 本下载入口提供官方安装包、图文教程和许可，不提供软件开发或二次分发授权。完整条件见 [使用许可](LICENSE) 和 [中文说明](docs/license-zh.md)。旧版已经合法取得的许可不因新版条款被追溯撤销；第三方组件继续按原许可使用。
 
 ## 从这里开始
 
-1. [下载 APK](https://github.com/gaoziqiang404-rgb/ZotNote/releases)：多数较新安卓平板选 ARM64；不确定架构时选 universal，二选一。
+1. [下载 0.27.54-beta.1 APK](https://github.com/gaoziqiang404-rgb/ZotNote/releases/tag/v0.27.54-beta.1)：多数较新安卓平板选 ARM64；不确定架构时选 universal，二选一。
 2. [新手图文教程](docs/tutorial/README.md)：安装 → 先备份 → Zotero 连接 → 文件同步 → 阅读/记录 → DeepSeek → 恢复与排错。教程包含真实软件及官网配图。
 3. **先完成已校验备份，再覆盖升级同一公开版，不要卸载。** [旧个人版迁移与重装恢复](docs/tutorial/08-migration.md) 需要按教程操作，应用之间不会自动迁移资料。
 4. [数据、隐私与费用](docs/privacy.md)：AI 使用自己的 API Key；论文、历史和页面图像可能发送到你启用的 AI 服务。
@@ -30,4 +30,4 @@ GitHub 自动生成的 “Source code (zip/tar.gz)” 是本下载仓库的教�
 
 反馈请使用 [Issues](https://github.com/gaoziqiang404-rgb/ZotNote/issues)，附上版本、设备、复现步骤及打码后的截图。不要公开密钥、私人论文、完整备份或个人账户信息。业余维护，不承诺响应时限。
 
-[本版发布与核验范围](docs/DISTRIBUTION_ACCEPTANCE.md) · [第三方许可和材料](THIRD_PARTY_NOTICES.md) · [中文使用许可](docs/license-zh.md)
+[本版更新说明](docs/RELEASE_NOTES-0.27.54-beta.1.md) · [历史分发与核验记录](docs/DISTRIBUTION_ACCEPTANCE.md) · [第三方许可和材料](THIRD_PARTY_NOTICES.md) · [中文使用许可](docs/license-zh.md)
